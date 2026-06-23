@@ -1,0 +1,85 @@
+.main{
+
+    border-color: rgb(20, 4, 35);
+    border-style: solid;
+    border-width: medium;
+    
+    width: 300px;
+    margin-top: 100px;
+    
+    
+    margin-left: 550px;
+    padding: 50px;
+
+}
+
+body{
+    background-color: rgb(233, 159, 196);
+}
+
+
+.user{
+
+    border-color: rgb(23, 6, 39);
+    border-style: solid;
+    border-width: medium;
+
+    
+    width: 300px;
+    margin-top: 100px;
+    
+    
+    margin-left: 550px;
+    padding: 50px;
+}
+
+h2{
+    
+    color: rgb(151, 65, 159);
+    text-align: center;
+    
+    
+}
+
+.buse{
+
+    position: relative;
+    left:70px
+    
+    
+}
+
+label{
+
+    display: flex;
+    
+}
+
+
+.can{
+
+    position: relative;
+    left:70px
+
+}
+
+.auth{
+
+    border-color: rgb(23, 6, 39);
+    border-style: solid;
+    border-width: medium;
+
+    
+    width: 300px;
+    margin-top: 100px;
+    
+    
+    margin-left: 550px;
+    padding: 50px;
+
+}
+
+.register{
+    position: relative;
+    left:70px
+}
